@@ -10,6 +10,10 @@
 [![GitHub](https://img.shields.io/badge/GitHub-khan--insea-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khan-insea)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insightads.vn@gmail.com)
 
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/khan7th5.iam)
+[![Zalo](https://img.shields.io/badge/Zalo-0068FF?style=for-the-badge&logo=zalo&logoColor=white)](https://zalo.me/0338808117)
+
+
 ![Profile Views](https://komarev.com/ghpvc/?username=khan-insea&color=0e7490&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
@@ -99,11 +103,21 @@ I'm passionate about web development, digital marketing and online advertising. 
 
 ---
 
+
 ## 🌐 Connect With Me
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-insightads.vn%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insightads.vn@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-Khan-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/khan7th5.iam)
+[![Zalo](https://img.shields.io/badge/Zalo-0338808117-0068FF?style=for-the-badge&logo=zalo&logoColor=white)](https://zalo.me/0338808117)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insightads.vn@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-khan--insea-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khan-insea)
+
+### Building Websites. Driving Growth. 🌊
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0369A1,100:38BDF8&height=120&section=footer"/>
+
+</div>
 
 [![GitHub](https://img.shields.io/badge/GitHub-khan--insea-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khan-insea)
 
