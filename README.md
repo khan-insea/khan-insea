@@ -20,19 +20,54 @@
 
 ---
 
+
 ## 👋 About Me
 
 Hi, I'm **Duong Duy Khang**, also known as **Khan, Insight or Sea**.
 
-I'm passionate about web development, digital marketing and online advertising. I focus on building digital experiences that connect technology, creativity and business growth.
+I'm a Web Developer with hands-on experience in website development, digital marketing and Google Ads, particularly in the Tourism and Automotive industries.
 
-- 💻 **Focus:** Web Development
-- 📈 **Marketing:** Digital Marketing & Advertising
-- 🚀 **Interests:** Marketing Technology & AI Automation
+I combine technology and digital advertising to build websites, enhance customer experiences and support business growth.
+
+- 💻 **Expertise:** Web Design & Development
+- 📈 **Advertising:** Google Ads & Digital Marketing
+- 🏝️ **Industry Experience:** Tourism & Hospitality
+- 🚘 **Industry Experience:** Automotive
+- 🚀 **Interests:** AI Automation & Marketing Technology
 - 📍 **Location:** Rach Gia, An Giang, Vietnam
 - 📧 **Contact:** insightads.vn@gmail.com
 
+
 ---
+
+## 💼 Professional Experience
+
+### 🏝️ Tourism & Hospitality
+
+- Website Design & Development
+- Google Ads Campaigns
+- Tourism & Hospitality Digital Marketing
+
+### 🚘 Automotive Industry
+
+- Automotive Website Design & Development
+- Google Ads Campaigns
+- Automotive Digital Marketing
+
+---
+
+## 🎯 Core Expertise
+
+| Web Development | Digital Advertising |
+| :--- | :--- |
+| Website Design | Google Ads |
+| Website Development | Digital Marketing |
+| Business Websites | Tourism Advertising |
+| Event Websites | Automotive Advertising |
+| Product Websites | Digital Campaigns |
+
+---
+
 
 ## 🛠️ Technologies & Tools
 
@@ -77,7 +112,74 @@ I'm passionate about web development, digital marketing and online advertising. 
 
 ---
 
-## 📂 Featured Projects
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌿 THE TEE-O
+
+**Product & Brand Website**
+
+A product website for a mosquito incense brand made from dried pepper waste.
+
+`Brand Website` `Product Marketing`
+
+[![Live Demo](https://img.shields.io/badge/Live_Website-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://the-tee-o.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏃 FUN RACE HÒN SƠN 2026
+
+**Event & Tourism Website**
+
+A website for the Green Hon Son 2026 running event.
+
+`Tourism` `Event Website`
+
+[![Live Demo](https://img.shields.io/badge/Live_Website-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://funrace2026honson.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚌 VISION BUS
+
+**Healthcare Website**
+
+A web project for Vision Bus by Mat Sai Gon Kien Giang.
+
+`Healthcare` `Web Development`
+
+[![Live Demo](https://img.shields.io/badge/Live_Website-0369A1?style=for-the-badge&logo=vercel&logoColor=white)](https://vision-bus-mvp.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎁 MGS MINIGAME
+
+**Digital Campaign Website**
+
+A promotional campaign website displaying the prize draw participant list.
+
+`Minigame` `Digital Campaign`
+
+[![Live Demo](https://img.shields.io/badge/Live_Website-0369A1?style=for-the-badge&logo=vercel&logoColor=white)](https://duthuong-minigame-mgs.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+### 🐋 Whale Solutions
+
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khan-insea/Whale-Solutions)
+
+---
+
 
 ### 🐋 Whale Solutions
 
