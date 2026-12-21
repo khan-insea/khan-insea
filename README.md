@@ -1,23 +1,43 @@
-# Duong Duy Khang
+<div align="center">
+  <img src="assets/deep.svg" width="100%" alt="Khan / Insight / Sea" />
+</div>
 
-**Web Developer · Google Ads · Digital Marketing**
-Rạch Giá, An Giang
+<br/>
 
-I build websites and run Google Ads, mainly for tourism and automotive businesses.
+```text
+> whoami
+duong duy khang — khan · insight · sea
 
-## Projects
+> role
+web developer · google ads · digital marketing
 
-- [THE TEE-O](https://the-tee-o.vercel.app/)
-- [FUN RACE HÒN SƠN 2026](https://funrace2026honson.vercel.app/)
-- [VISION BUS](https://vision-bus-mvp.vercel.app/)
-- [MGS MINIGAME](https://duthuong-minigame-mgs.vercel.app/)
-- [Hòn Sơn Travel](https://hon-son-travel.vercel.app/)
-- [Whale Solutions](https://whale-solutions.vercel.app/)
+> builds
+websites and ad campaigns for tourism and automotive brands
 
-## Stack
+> origin
+10.0125° N, 105.0809° E — rạch giá, an giang
 
-TypeScript · JavaScript · Vercel · Google Ads
+> status
+quiet on the surface.
+```
 
-## Contact
+### signals
 
-[Email](mailto:insightads.vn@gmail.com) · [Facebook](https://www.facebook.com/khan7th5.iam) · [Zalo](https://zalo.me/0338808117)
+- `01` [THE TEE-O](https://the-tee-o.vercel.app/)
+- `02` [FUN RACE HÒN SƠN 2026](https://funrace2026honson.vercel.app/)
+- `03` [VISION BUS](https://vision-bus-mvp.vercel.app/)
+- `04` [MGS MINIGAME](https://duthuong-minigame-mgs.vercel.app/)
+- `05` [HÒN SƠN TRAVEL](https://hon-son-travel.vercel.app/) — travel guide: places, blog, plans
+- `06` [WHALE SOLUTIONS](https://whale-solutions.vercel.app/)
+
+### toolkit
+
+`TypeScript` · `JavaScript` · `Vercel` · `Google Ads`
+
+### open channel
+
+[email](mailto:insightads.vn@gmail.com) · [facebook](https://www.facebook.com/khan7th5.iam) · [zalo](https://zalo.me/0338808117)
+
+<br/>
+
+<div align="center"><sub><i>against the tide. beyond the horizon.</i></sub></div>
